@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: Disorder - Buff Manager
+## Category: Disorder
+## Notes: Buttons on your party and raid frames for the buffs each member is missing.
+## Version: 0.1.0
+
+Buffs.lua
+BuffManager.lua
